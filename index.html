@@ -88,8 +88,8 @@
     }
 
     // Le jeu est chiffré : la clé est dans le lien, après le #, une partie que le navigateur n'envoie jamais au serveur.
-    var FICHIERS = {"data":{"url":"Build/c05bbd9fe756a9b0fbf6a88c.bin","taille":4205398},"framework":{"url":"Build/d8c30737ec03a52330d4a54a.bin","taille":76413},"wasm":{"url":"Build/18e9a7f9d6d3fc1532f74d76.bin","taille":3577440},"loader":{"url":"Build/6524cf8a1942bdf68a84889e.bin","taille":117921}};
-    var TEMOIN = "yzHekdd0C5XKQIUW8p1skwyD0SmXtJmhJMVDtW0DpQh5XfM8O9e8kWwj"; // pour refuser une mauvaise clé sans rien télécharger
+    var FICHIERS = {"wasm":{"url":"Build/165f698f2d355e44d234c106.bin","taille":3571573},"data":{"url":"Build/8a9044afdf6ad283b96d0cbd.bin","taille":4207068},"framework":{"url":"Build/a3e6a4aab1e32421b36b8ad1.bin","taille":76380},"loader":{"url":"Build/edec972c94c49a800b823cb1.bin","taille":117921}};
+    var TEMOIN = "kEt9gQqoZ4_AlHhNkJgDWpCNhKLsy17b45a5B4bH03UI5VmfG6RD2KUr"; // pour refuser une mauvaise clé sans rien télécharger
     var MEMOIRE = "loie-cle";
 
     function octets(t) { return Uint8Array.from(atob(t.replace(/-/g, "+").replace(/_/g, "/")), function (c) { return c.charCodeAt(0); }); }
